@@ -1,0 +1,42 @@
+{
+  "name": "vuz-report-builder",
+  "version": "0.1.0",
+  "description": "Create and audit Russian-language university reports from user-provided materials using university formatting rules.",
+  "keywords": [
+    "university",
+    "report",
+    "formatting",
+    "laboratory",
+    "coursework",
+    "VSUES"
+  ],
+  "author": "Nikita",
+  "license": "MIT",
+  "skills": "./skills/",
+  "skillInstructions": "Use the university-report-writing skill whenever the user asks to create, revise, format, or check a university report. Work from the user's assignment and evidence, apply the newest supplied university or department rules before the bundled VSUES STO 2015 baseline, and write in Russian unless the user requests another language. Never invent measurements, calculations, results, identities, sources, or citations. Ask focused questions for missing essentials or use clearly marked placeholders only when the user wants a draft. Before any file delivery, check structure, formatting, numbering, cross-references, calculations, and bibliography; disclose any remaining limitations.",
+  "interface": {
+    "defaultLocale": "en-US",
+    "locales": "./locales/",
+    "displayName": "University Report Builder",
+    "shortDescription": "University reports",
+    "longDescription": "Builds Russian-language lab reports, coursework, practice reports and other university papers from the user's materials. Applies the bundled VSUES STO 2015 baseline or newer supplied rules, checks structure, formulas, tables, figures, citations and appendices, and clearly flags missing information instead of inventing it.",
+    "developerName": "Nikita",
+    "iconUrl": "https://avatar.moonshot.cn/avatar/plugin/fallback3.png",
+    "category": "PRODUCTIVITY",
+    "brandColor": {
+      "light": "#1783FF",
+      "dark": "#1783FF"
+    },
+    "tryPrompts": [
+      "Create a lab report from my data and university rules",
+      "Check my coursework against the university standard",
+      "Format my practice report and list missing details"
+    ],
+    "skillOverrides": {
+      "university-report-writing": {
+        "displayName": "University report writing",
+        "description": "Create, format and audit university reports from supplied materials and formatting rules."
+      }
+    }
+  }
+}
